@@ -8,8 +8,8 @@
 # chezmoi_<ver>_checksums.txt (the darwin_arm64 line), run again.
 set -eu
 
-CHEZMOI_VERSION=2.74.0
-CHECKSUM_darwin_arm64="9d89672a597a9333ab47ea5173fcececb85c04864205686a7aa5699c3d8bd98c"
+CHEZMOI_VERSION=2.75.0
+CHECKSUM_darwin_arm64="685845cb4018e9c99c6ab3aa8d14bef095f2d3eef74daf18bf88001bd69de013"
 
 repo_dir=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 bindir="$repo_dir/.homebrew/bin"
