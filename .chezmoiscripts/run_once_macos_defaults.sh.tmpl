@@ -1,11 +1,11 @@
 #!/bin/sh
-# Declarative macOS preferences — direct port of nix-darwin's system.defaults.
+# Declarative macOS preferences - direct port of nix-darwin's system.defaults.
 # Source of truth: .chezmoidata/macos.toml (comments live there).
 # `defaults write -json` preserves types exactly like nix-darwin's generated
 # writeDefaults script. Kicking affected agents is what nix-darwin did too
 # (it restarts Dock/Finder via `killall` on change).
 set -eu
-pref() { defaults write -json "$1" "$2" "$3"; }
+pref() { defaults write  "$1" "$2" "$3"; }
 {{ range $domain, $prefs := .preferences }}
 # ---- {{ $domain }} ----
 {{- range $key, $value := $prefs }}
