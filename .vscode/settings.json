@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "*.toml.tmpl": "toml",
+        "*.sh.tmpl": "shellscript"
+        
+    }
+}
