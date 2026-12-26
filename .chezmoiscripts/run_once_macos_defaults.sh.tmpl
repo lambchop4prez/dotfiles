@@ -15,6 +15,6 @@ pref "{{ $domain }}" "{{ $key }}" '{{ $value | toJson }}'
 
 # nix-darwin's `reasonableTimeToWaitBeforeKillall` equivalent, minus the
 # 5-second timer: restart only agents whose prefs we actually touched.
-killall Dock 2>/dev/null || true
-killall Finder 2>/dev/null || true
-killall -HUP SystemUIServer 2>/dev/null || true
+# killall Dock 2>/dev/null || true
+# killall Finder 2>/dev/null || true
+# killall -HUP SystemUIServer 2>/dev/null || true

@@ -1,0 +1,1 @@
+zstyle ':zephyr:plugin:prompt' 'theme' 'starship'

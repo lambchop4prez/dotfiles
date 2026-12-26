@@ -1,17 +1,20 @@
 # ~/.zsh_plugins.txt — antidote bundle (was home-manager zsh.antidote.plugins).
 # Update with: antidote update ~/.zsh_plugins.txt
 rupa/z
+mattmc3/zephyr path:plugins/autosuggest
+mattmc3/zephyr path:plugins/color
 mattmc3/zephyr path:plugins/completion
+mattmc3/zephyr path:plugins/compstyle
+mattmc3/zephyr path:plugins/confd
+mattmc3/zephyr path:plugins/directory
+mattmc3/zephyr path:plugins/editor
+mattmc3/zephyr path:plugins/environment
+mattmc3/zephyr path:plugins/history
+mattmc3/zephyr path:plugins/homebrew
+mattmc3/zephyr path:plugins/macos conditional:is-macos
+mattmc3/zephyr path:plugins/prompt
+mattmc3/zephyr path:plugins/utility
+mattmc3/zephyr path:plugins/zfunctions
 romkatv/zsh-bench kind:path
 olets/zsh-abbr kind:defer
-belak/zsh-utils path:editor
-belak/zsh-utils path:history
-belak/zsh-utils path:prompt
-belak/zsh-utils path:utility
-belak/zsh-utils path:completion
-mattmc3/zfunctions
-zshzoo/macos conditional:is-macos
-zsh-users/zsh-autosuggestions
 zdharma-continuum/fast-syntax-highlighting kind:defer
-zsh-users/zsh-history-substring-search
-romkatv/powerlevel10k
